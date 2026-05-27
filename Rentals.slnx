@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Rentals.Models/Rentals.Models.csproj" />
+  <Project Path="Rentals.UI/Rentals.UI.csproj" />
+</Solution>
